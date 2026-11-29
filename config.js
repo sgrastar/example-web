@@ -1,7 +1,7 @@
 // Copy this file to config.js. These are public application settings, never client secrets.
 window.AUTHRIM_CONFIG = {
-  issuer: "https://your-tenant.authrim.com",
-  clientId: "your-client-id",
+  issuer: "https://demo-tatchhj5a6.authrim-demo.com",
+  clientId: "8a77b403-c856-4785-aefb-1bd2e44b4478",
   profile: "token",
   scopes: ["openid", "profile", "email"],
 
