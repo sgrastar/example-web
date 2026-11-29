@@ -3,8 +3,10 @@ window.AUTHRIM_CONFIG = {
   issuer: "https://demo-tatchhj5a6.authrim-demo.com",
   clientId: "8a77b403-c856-4785-aefb-1bd2e44b4478",
   profile: "token",
-  scopes: ["openid", "profile", "email"],
+  //scopes: ["openid", "profile", "email"],
+  scopes: ["openid"],
 
+  
   // All pages share this policy. Memory-only storage is lost on an HTML page navigation.
   storage: { storage: "sessionStorage" },
 
